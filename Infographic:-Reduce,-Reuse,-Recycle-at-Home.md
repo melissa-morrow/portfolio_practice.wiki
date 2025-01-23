@@ -1,1 +1,1 @@
-![Eco Infographic](https://github.com/melissa-morrow/portfolio_practice/blob/main/Eco%20Infographic.jpg)
+![Eco Infographic](https://github.com/melissa-morrow/portfolio_practice/blob/main/Eco-Infographic.jpg)
